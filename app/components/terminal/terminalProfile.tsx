@@ -18,7 +18,7 @@ export default function TerminalProfile() {
           </div>
         ) : (
           <Image
-            src="/profile.jpg"
+            src="/kevin-ny.jpg"
             alt="Kevin Nzayituriki"
             fill
             sizes="112px"
@@ -34,13 +34,13 @@ export default function TerminalProfile() {
         </h2>
         <div className="mt-1 flex flex-wrap gap-x-3 gap-y-1 font-mono text-xs sm:text-sm">
           <span className="text-term-accent">Full-Stack Developer</span>
-          <span className="text-term-accent2">2+ Years Coding</span>
+          <span className="text-term-accent2">3+ Years Coding</span>
         </div>
         <p className="mt-2 max-w-4xl font-mono text-xs leading-6 text-term-dim sm:text-sm">
-          I&apos;m a full-stack developer with 2 years of hands-on experience
+          I&apos;m a full-stack developer with 3 years of hands-on experience
           building modern web applications. I enjoy working across the frontend
-          and backend, turning ideas into functional, user-friendly products.
-          I work with technologies like React, Next.js, TypeScript, Node.js,
+          and backend, turning ideas into functional, user-friendly products. I
+          work with technologies like React, Next.js, TypeScript, Node.js,
           Python, FastAPI, and PostgreSQL, and I&apos;m always exploring better
           ways to build reliable and maintainable software.
         </p>

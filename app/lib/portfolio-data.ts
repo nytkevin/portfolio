@@ -37,7 +37,7 @@ export type Project = {
 };
 
 export const portfolioIntro =
-  "I've spent the last 2+ years building web applications, exploring new technologies, and solving problems through code. I enjoy creating responsive, intuitive experiences and turning complex ideas into software that makes people's lives easier.";
+  "I've spent the last 3+ years building web applications, exploring new technologies, and solving problems through code. I enjoy creating responsive, intuitive experiences and turning complex ideas into software that makes people's lives easier.";
 
 export const technologies: TechnologyCategory[] = [
   {
